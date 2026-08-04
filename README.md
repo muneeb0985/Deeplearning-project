@@ -13,3 +13,37 @@ Interactive dashboard — review session results after the interview
 Tech Stack
 
 Frontend: React (Vite), WebSockets for real-time communication Backend / ML: Python, CNN (posture/vision model), BERT (NLP evaluation), LLM integration for question generation Other: REST API layer connecting the React frontend to the Python ML backend
+Project Structure
+File	Purpose
+CameraFeed.jsx	Handles live video capture in the browser
+MicRecorder.jsx	Captures and streams audio input
+Interview.jsx / QuestionBox.jsx	Core interview flow and question UI
+Dashboard.jsx	Post-interview results view
+cnn.py	Posture/vision model
+Bert1.py	BERT-based response evaluation
+llm.py	LLM question generation / feedback logic
+live_predict.py	Real-time inference pipeline
+posture1.py	Posture detection logic
+voice.py	Voice processing pipeline
+socket.jsx / api.jsx	Frontend-backend communication layer
+Project Structure
+File	Purpose
+CameraFeed.jsx	Handles live video capture in the browser
+MicRecorder.jsx	Captures and streams audio input
+Interview.jsx / QuestionBox.jsx	Core interview flow and question UI
+Dashboard.jsx	Post-interview results view
+cnn.py	Posture/vision model
+Bert1.py	BERT-based response evaluation
+llm.py	LLM question generation / feedback logic
+live_predict.py	Real-time inference pipeline
+posture1.py	Posture detection logic
+voice.py	Voice processing pipeline
+socket.jsx / api.jsx	Frontend-backend communication layer
+
+Status
+
+🚧 Actively in development — core pipelines (posture detection, BERT evaluation, live prediction, voice capture) are implemented; UI polish and end-to-end integration ongoing.
+
+Motivation
+
+Built to explore how computer vision, NLP, and generative AI can combine into a single real-time evaluation system — going beyond a chatbot Q&A format into something that reads posture, tone, and content together.
