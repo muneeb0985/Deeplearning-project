@@ -9,11 +9,11 @@
   <img src="https://img.shields.io/badge/CNN-Computer_Vision-2E8B57?style=for-the-badge" alt="CNN">
   <img src="https://img.shields.io/badge/BERT-NLP-orange?style=for-the-badge" alt="BERT">
   <img src="https://img.shields.io/badge/Generative_AI-LLM-purple?style=for-the-badge" alt="Generative AI">
-  <img src="https://img.shields.io/badge/Status-In_Development-yellow?style=for-the-badge" alt="Development Status">
+  <img src="https://img.shields.io/badge/Status-In_Development-yellow?style=for-the-badge" alt="In Development">
 </p>
 
 <p align="center">
-  **Computer Vision · Natural Language Processing · Speech Processing · Generative AI**
+  <strong>Computer Vision · Natural Language Processing · Speech Processing · Generative AI</strong>
 </p>
 
 ---
@@ -41,74 +41,71 @@
 
 ## 📌 Overview
 
-**I Interviewer** is an AI-powered mock interview platform designed to help candidates practice interviews and evaluate their performance through automated feedback.
+**I Interviewer** is an AI-powered mock interview platform designed to help candidates practice interviews and receive automated feedback about their responses and presentation.
 
-Traditional interview preparation often involves reading questions, practicing answers, or asking another person to conduct a mock interview. However, candidates may not always receive detailed feedback about their answers, communication, or presentation.
+Traditional interview preparation often involves reading questions, practicing answers, or asking another person to conduct a mock interview. These methods can be useful, but candidates may not always receive detailed and consistent feedback about their answers, communication, or presentation.
 
-I Interviewer aims to improve this experience by combining multiple Artificial Intelligence technologies into one platform.
+I Interviewer aims to make interview practice more interactive by bringing multiple Artificial Intelligence technologies together in one platform.
 
-The system brings together four major AI components:
+The project explores four main AI components:
 
-- **Computer Vision (CNN):** Analyzes camera input for posture-related visual patterns.
-- **Natural Language Processing (BERT):** Examines the contextual relevance of candidate answers.
-- **Speech Processing:** Processes recorded voice responses and extracts spoken information.
+- **Computer Vision (CNN):** Processes camera input to identify visual patterns related to posture.
+- **Natural Language Processing (BERT):** Analyzes the contextual relevance of candidate answers.
+- **Speech Processing:** Handles recorded voice responses and prepares spoken information for evaluation.
 - **Generative AI (LLM):** Supports dynamic interview questions, contextual follow-up questions, and AI-generated feedback.
 
-The frontend is developed using React and Vite, while the backend uses Python to coordinate application functionality and AI processing.
+The frontend is developed with **React and Vite**, while the **Python backend** coordinates application functionality and AI processing.
 
-### Project Highlights
+### Project highlights
 
-- AI-powered mock interview sessions.
+- AI-assisted mock interview sessions.
 - Dynamic interview question generation.
-- Camera-based visual input.
-- CNN-based posture-related analysis.
-- Microphone-based voice recording.
+- Browser-based camera and microphone access.
+- CNN-based posture-related visual analysis.
+- Audio recording and speech processing.
 - BERT-based contextual answer evaluation.
-- Speech processing for spoken responses.
 - LLM-powered follow-up questions.
 - AI-assisted interview feedback.
 - Centralized interview results dashboard.
-- REST API and WebSocket communication.
-- Integration of multiple AI technologies.
+- REST API integration and WebSocket communication, where implemented.
+- Integration of multiple AI technologies in one application.
 
-### Project Information
+### Project information
 
 | Component | Description |
 |---|---|
-| Project Name | I Interviewer |
+| Project name | I Interviewer |
 | Category | Artificial Intelligence |
-| Application Type | AI-Powered Interview Platform |
+| Application type | AI-powered interview practice platform |
 | Frontend | React + Vite |
 | Backend | Python |
-| Computer Vision | CNN |
-| NLP | BERT |
-| Speech Processing | Audio Processing |
+| Computer vision | CNN |
+| Natural Language Processing | BERT |
+| Speech processing | Audio processing |
 | Generative AI | Large Language Models |
-| Communication | REST APIs + WebSockets |
-| Current Status | In Development |
+| Communication | REST APIs and WebSockets |
+| Current status | In Development |
 
 ---
 
 ## ❗ Problem Statement
 
-Preparing for technical, professional, and HR interviews requires more than memorizing questions and answers.
+Preparing for technical, professional, and HR interviews requires more than memorizing questions and answers. Candidates need opportunities to practice realistic interview interactions and understand how effectively they communicate their knowledge.
 
-Candidates need opportunities to practice realistic interview interactions and understand how effectively they communicate their knowledge.
+Traditional interview preparation methods can have several limitations:
 
-Traditional interview preparation methods have several limitations:
-
-- Limited automated feedback.
+- Limited access to detailed feedback.
 - Heavy dependence on predefined questions.
 - Lack of context-aware follow-up questions.
 - Difficulty evaluating answer relevance.
 - Limited analysis of spoken responses.
-- Lack of visual presentation analysis.
-- No centralized platform for reviewing interview performance.
-- Limited opportunities for repeated practice.
+- Little structured feedback about visual presentation.
+- No centralized place to review practice results.
+- Limited opportunities for repeated, self-guided practice.
 
-These limitations make it difficult for candidates to identify their weaknesses and understand which areas require improvement.
+These limitations can make it difficult for candidates to identify weaknesses and decide which areas need more practice.
 
-### 💡 Proposed Solution
+### Proposed solution
 
 I Interviewer proposes an AI-powered interview simulation platform that combines Computer Vision, Natural Language Processing, Speech Processing, and Generative AI.
 
@@ -121,21 +118,19 @@ The system aims to:
 5. Examine visual input for posture-related observations.
 6. Generate relevant follow-up questions based on previous responses.
 7. Produce AI-assisted interview feedback.
-8. Present evaluation insights through a centralized dashboard.
+8. Present available evaluation insights through a centralized dashboard.
 
-**Primary Goal:** Build an intelligent interview practice environment that helps candidates understand their performance, identify areas for improvement, and prepare more effectively for real interviews.
+**Primary goal:** Build an intelligent interview practice environment that helps candidates understand their performance, identify areas for improvement, and prepare more effectively for real interviews.
 
 ---
 
 ## ✨ Key Features
 
-### 1. 🎥 Computer Vision and Posture Analysis
+### 1. 🎥 Computer Vision and posture analysis
 
-The Computer Vision component uses CNN-based techniques to process visual information captured through the candidate's camera.
+The Computer Vision component uses CNN-based techniques to process visual information captured through the candidate's camera. It focuses on identifying visual patterns that may support posture-related observations.
 
-It focuses on identifying visual patterns that can support posture-related analysis.
-
-**Core Capabilities:**
+**Core capabilities:**
 
 - Browser-based camera integration.
 - Video frame processing.
@@ -143,41 +138,39 @@ It focuses on identifying visual patterns that can support posture-related analy
 - Posture-related visual analysis.
 - Model inference during interview sessions.
 
-### 2. 🎤 Voice Recording and Speech Processing
+### 2. 🎤 Voice recording and speech processing
 
-The Speech Processing component handles spoken responses captured during interview sessions.
+The Speech Processing component handles spoken responses captured during interview sessions. It processes recorded audio and prepares spoken-response information for further evaluation.
 
-It processes recorded audio and prepares spoken-response information for further evaluation.
-
-**Core Capabilities:**
+**Core capabilities:**
 
 - Browser-based microphone integration.
 - Audio recording of interview responses.
 - Recorded audio processing.
-- Extraction of spoken-response information.
+- Preparation of spoken-response information.
 - Integration with the NLP evaluation pipeline.
 
-### 3. 🧠 BERT-Based Response Evaluation
+### 3. 🧠 BERT-based response evaluation
 
 The NLP component uses BERT to analyze the contextual meaning of candidate responses.
 
-Unlike basic keyword matching, BERT creates contextual language representations that help examine the relationship between an interview question and its corresponding answer.
+Unlike basic keyword matching, BERT creates contextual language representations. These representations can help examine the relationship between an interview question and its corresponding answer.
 
-**Core Capabilities:**
+**Core capabilities:**
 
-- Contextual understanding of interview questions and answers.
+- Contextual processing of interview questions and answers.
 - Semantic relationship analysis.
 - Response relevance evaluation.
 - Question-and-answer comparison.
 - Support for automated response assessment.
 
-### 4. 🤖 LLM-Powered Interview Generation
+### 4. 🤖 LLM-powered interview generation
 
 The Generative AI component supports dynamic interview interactions through Large Language Models.
 
-Instead of relying exclusively on predefined questions, the platform aims to generate questions according to the selected interview context and previous candidate responses.
+Instead of relying only on predefined questions, the platform aims to generate questions according to the selected interview context and previous candidate responses.
 
-**Core Capabilities:**
+**Core capabilities:**
 
 - Dynamic interview question generation.
 - Contextual follow-up questions.
@@ -185,29 +178,29 @@ Instead of relying exclusively on predefined questions, the platform aims to gen
 - AI-generated feedback.
 - Adaptive interview interactions.
 
-### 5. ⚡ Real-Time Processing and Communication
+### 5. ⚡ Processing and communication
 
 The application connects frontend components with backend AI processing services.
 
-**Core Capabilities:**
+**Core capabilities:**
 
 - REST API integration between React and Python.
-- WebSocket-based communication.
+- WebSocket-based communication, where configured.
 - Browser audio and video integration.
 - AI model inference integration.
-- Coordination between different processing components.
+- Coordination between processing components.
 
-### 6. 📊 Interview Results Dashboard
+### 6. 📊 Interview results dashboard
 
-The dashboard provides a centralized interface for reviewing available interview evaluation results.
+The dashboard provides a central interface for reviewing available interview evaluation results.
 
-**Core Capabilities:**
+**Core capabilities:**
 
 - Interview performance overview.
 - AI-generated feedback presentation.
 - Evaluation insights.
 - Identification of potential strengths and improvement areas.
-- Centralized interview result review.
+- Centralized review of interview results.
 
 ---
 
@@ -217,11 +210,9 @@ I Interviewer combines multiple AI technologies, with each component handling a 
 
 ### 1. Computer Vision — Convolutional Neural Network (CNN)
 
-Computer Vision processes visual information captured through the candidate's camera.
+Computer Vision processes visual information captured through the candidate's camera. A Convolutional Neural Network is used to identify visual patterns that support posture-related analysis.
 
-A Convolutional Neural Network is used to identify visual patterns that support posture-related analysis.
-
-**Main Responsibilities:**
+**Main responsibilities:**
 
 - Process camera input.
 - Extract visual features from frames.
@@ -233,19 +224,17 @@ A Convolutional Neural Network is used to identify visual patterns that support 
 | Input | Camera frames or visual information |
 | Technology | CNN |
 | Processing | Visual feature extraction and classification |
-| Expected Output | Posture-related observations |
+| Expected output | Posture-related observations |
 
 ### 2. Natural Language Processing — BERT
 
-BERT (Bidirectional Encoder Representations from Transformers) analyzes the contextual meaning of candidate responses.
+BERT (Bidirectional Encoder Representations from Transformers) analyzes the contextual meaning of candidate responses. It creates contextual representations of text that can help examine the relationship between an interview question and its corresponding answer.
 
-It creates contextual representations of text that help examine the relationship between an interview question and its corresponding answer.
-
-**Main Responsibilities:**
+**Main responsibilities:**
 
 - Process interview questions.
 - Analyze candidate responses.
-- Understand contextual relationships.
+- Identify contextual relationships.
 - Evaluate semantic relevance.
 - Support automated response assessment.
 
@@ -254,15 +243,13 @@ It creates contextual representations of text that help examine the relationship
 | Input | Interview question and candidate answer |
 | Technology | BERT |
 | Processing | Contextual language representation |
-| Expected Output | Response relevance information |
+| Expected output | Response relevance information |
 
 ### 3. Speech Processing
 
-Speech Processing connects spoken candidate responses with the NLP evaluation component.
+Speech Processing connects spoken candidate responses with the NLP evaluation component. It handles audio input and prepares the required information for further analysis.
 
-It handles audio input and prepares the required information for further analysis.
-
-**Main Responsibilities:**
+**Main responsibilities:**
 
 - Capture spoken responses.
 - Process recorded audio.
@@ -273,17 +260,15 @@ It handles audio input and prepares the required information for further analysi
 | Attribute | Description |
 |---|---|
 | Input | Recorded audio |
-| Technology | Speech Processing |
+| Technology | Speech processing |
 | Processing | Audio handling and speech extraction |
-| Expected Output | Processed audio and spoken-response information |
+| Expected output | Processed audio and spoken-response information |
 
 ### 4. Generative AI — Large Language Models (LLMs)
 
-Large Language Models support dynamic interview interactions and automated feedback generation.
+Large Language Models support dynamic interview interactions and automated feedback generation. The system uses interview context and previous responses to support relevant questions and follow-up interactions.
 
-The system uses interview context and previous responses to support more relevant interview questions and follow-up interactions.
-
-**Main Responsibilities:**
+**Main responsibilities:**
 
 - Generate interview questions.
 - Create contextual follow-up questions.
@@ -296,24 +281,24 @@ The system uses interview context and previous responses to support more relevan
 | Input | Interview context, questions, candidate responses, and evaluation information |
 | Technology | LLM |
 | Processing | Contextual text generation |
-| Expected Output | Interview questions, follow-up questions, and feedback |
+| Expected output | Interview questions, follow-up questions, and feedback |
 
-### AI Component Summary
+### AI component summary
 
-| AI Component | Technology | Main Responsibility |
+| AI component | Technology | Main responsibility |
 |---|---|---|
 | Computer Vision | CNN | Posture-related visual analysis |
 | NLP | BERT | Contextual response evaluation |
-| Speech Processing | Audio Processing | Spoken-response processing |
+| Speech Processing | Audio processing | Spoken-response processing |
 | Generative AI | LLM | Dynamic questions and feedback |
 
 ---
 
 ## 🛠️ Technology Stack
 
-The project combines modern frontend technologies with Python-based AI and machine learning components.
+The project combines frontend technologies with Python-based AI and machine learning components.
 
-### Frontend Development
+### Frontend development
 
 <p>
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
@@ -326,9 +311,9 @@ The project combines modern frontend technologies with Python-based AI and machi
 | React | Builds interactive interfaces using reusable components. |
 | Vite | Provides the frontend development and build environment. |
 | JavaScript | Handles frontend logic and user interactions. |
-| Browser Media APIs | Provides camera and microphone access. |
+| Browser Media APIs | Provide camera and microphone access. |
 
-### Backend and Artificial Intelligence
+### Backend and artificial intelligence
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
@@ -343,15 +328,15 @@ The project combines modern frontend technologies with Python-based AI and machi
 | CNN | Supports computer vision-based posture analysis. |
 | BERT | Supports contextual candidate response evaluation. |
 | LLM | Generates interview questions and feedback. |
-| Speech Processing | Handles recorded voice responses and speech information. |
+| Speech processing | Handles recorded voice responses and speech information. |
 
-### Communication and Integration
+### Communication and integration
 
 | Technology | Purpose |
 |---|---|
-| REST APIs | Connects frontend components with backend services. |
-| WebSockets | Supports real-time communication and data exchange. |
-| Browser Media APIs | Provides camera and microphone integration. |
+| REST APIs | Connect frontend components with backend services. |
+| WebSockets | Support real-time communication and data exchange, where implemented. |
+| Browser Media APIs | Provide camera and microphone integration. |
 
 ---
 
@@ -359,78 +344,76 @@ The project combines modern frontend technologies with Python-based AI and machi
 
 I Interviewer follows a modular architecture in which different components handle specific responsibilities.
 
-The React frontend manages candidate interactions, while the Python backend coordinates application requests and AI processing.
+The React frontend manages candidate interactions, while the Python backend coordinates application requests and AI processing. The AI components process different information sources and contribute to the interview feedback.
 
-The AI components process different information sources and contribute to the overall interview feedback.
-
-### High-Level Architecture
+### High-level architecture
 
 ```text
-                    +----------------------+
-                    |      Candidate       |
-                    +----------+-----------+
-                               |
-                               v
-                    +----------------------+
-                    |     React + Vite     |
-                    |                      |
-                    | Interview Interface  |
-                    | Camera Integration   |
-                    | Microphone Recording |
-                    | Question Display     |
-                    | Results Dashboard    |
-                    +----------+-----------+
-                               |
-                         REST API /
-                         WebSocket
-                               |
-                               v
-                    +----------------------+
-                    |    Python Backend    |
-                    |                      |
-                    | Request Processing   |
-                    | Interview Management |
-                    | Audio Processing     |
-                    | AI Model Integration |
-                    +----------+-----------+
-                               |
-              +----------------+----------------+
-              |                |                |
-              v                v                v
-       +-------------+  +-------------+  +-------------+
-       | Computer    |  | NLP         |  | Generative  |
-       | Vision      |  | Evaluation  |  | AI          |
-       |             |  |             |  |             |
-       | CNN         |  | BERT        |  | LLM         |
-       |             |  |             |  |             |
-       | Posture     |  | Response    |  | Question    |
-       | Analysis    |  | Evaluation  |  | Generation  |
-       +------+------+  +------+------+  +------+------+
-              |                |                |
-              +----------------+----------------+
-                               |
-                               v
-                    +----------------------+
-                    |  Interview Results   |
-                    |                      |
-                    | Evaluation Insights  |
-                    | Performance Feedback |
-                    | AI-Generated Reports |
-                    +----------------------+
+                     +----------------------+
+                     |      Candidate       |
+                     +----------+-----------+
+                                |
+                                v
+                     +----------------------+
+                     |     React + Vite     |
+                     |                      |
+                     | Interview Interface  |
+                     | Camera Integration   |
+                     | Microphone Recording |
+                     | Question Display     |
+                     | Results Dashboard    |
+                     +----------+-----------+
+                                |
+                          REST API /
+                           WebSocket
+                                |
+                                v
+                     +----------------------+
+                     |    Python Backend    |
+                     |                      |
+                     | Request Processing   |
+                     | Interview Management |
+                     | Audio Processing     |
+                     | AI Model Integration |
+                     +----------+-----------+
+                                |
+              +-----------------+-----------------+
+              |                 |                 |
+              v                 v                 v
+       +-------------+   +-------------+   +-------------+
+       | Computer    |   | NLP         |   | Generative  |
+       | Vision      |   | Evaluation  |   | AI          |
+       |             |   |             |   |             |
+       | CNN         |   | BERT        |   | LLM         |
+       |             |   |             |   |             |
+       | Posture     |   | Response    |   | Question    |
+       | Analysis    |   | Evaluation  |   | Generation  |
+       +------+------+   +------+------+   +------+------+
+              |                 |                 |
+              +-----------------+-----------------+
+                                |
+                                v
+                     +----------------------+
+                     |  Interview Results   |
+                     |                      |
+                     | Evaluation Insights  |
+                     | Performance Feedback |
+                     | AI-Generated Reports |
+                     +----------------------+
 ```
 
-### Component Responsibilities
+### Component responsibilities
 
 | Component | Responsibility |
 |---|---|
 | Candidate | Participates in interview sessions. |
 | React + Vite | Provides the frontend interview interface. |
-| Python Backend | Coordinates application requests and AI processing. |
+| Python backend | Coordinates application requests and AI processing. |
 | Computer Vision | Processes visual input and posture-related patterns. |
-| NLP Evaluation | Analyzes the contextual relevance of answers. |
-| Speech Processing | Handles recorded voice responses. |
+| NLP evaluation | Analyzes the contextual relevance of answers. |
+| Speech processing | Handles recorded voice responses. |
 | Generative AI | Generates questions, follow-ups, and feedback. |
-| Interview Results | Presents available evaluation insights. |
+| Interview results | Presents available evaluation insights. |
 
 ---
 
@@ -439,95 +422,93 @@ The AI components process different information sources and contribute to the ov
 The platform follows a multi-stage workflow that connects candidate interactions with different AI processing components.
 
 | Step | Process | Description |
-|---|---|---|
-| 1 | Interview Initialization | Candidate starts a mock interview session. |
-| 2 | Question Generation | LLM generates questions based on the interview context. |
-| 3 | Response Capture | Candidate responds using the microphone and camera. |
-| 4 | Speech Processing | Recorded audio is processed to extract spoken-response information. |
-| 5 | Visual Analysis | CNN processes camera input for posture-related patterns. |
-| 6 | Answer Evaluation | BERT analyzes the contextual relevance of candidate answers. |
-| 7 | Follow-up Questions | LLM generates additional questions using previous responses. |
-| 8 | Feedback Generation | Available evaluation information is used to generate feedback. |
-| 9 | Results Presentation | Interview insights are displayed through the dashboard. |
+|---:|---|---|
+| 1 | Interview initialization | Candidate starts a mock interview session. |
+| 2 | Question generation | LLM generates questions based on the interview context. |
+| 3 | Response capture | Candidate responds using the microphone and camera. |
+| 4 | Speech processing | Recorded audio is processed to extract spoken-response information. |
+| 5 | Visual analysis | CNN processes camera input for posture-related patterns. |
+| 6 | Answer evaluation | BERT analyzes the contextual relevance of candidate answers. |
+| 7 | Follow-up questions | LLM generates additional questions using previous responses. |
+| 8 | Feedback generation | Available evaluation information is used to generate feedback. |
+| 9 | Results presentation | Interview insights are displayed through the dashboard. |
 
-### End-to-End Workflow
+### End-to-end workflow
 
 ```text
-               Start Interview
-                    |
-                    v
-              Generate Questions
-                    |
-                    v
-               Display Question
-                    |
-                    v
+                Start Interview
+                       |
+                       v
+               Generate Questions
+                       |
+                       v
+                Display Question
+                       |
+                       v
            Capture Candidate Response
-                    |
-               +-----+-----+
-               |           |
-               v           v
-             Camera    Microphone
-               |           |
-               v           v
-           Visual Input  Audio Input
-               |           |
-               v           v
-              CNN    Speech Processing
-               |           |
-               |           v
-               |       Response Text
-               |           |
-               |           v
-               |          BERT
-               |           |
-               +-----+-----+
-                     |
-                     v
-              Evaluation Results
-                     |
-                     v
-            LLM-Based Feedback
-                     |
-                     v
-            Interview Dashboard
+                       |
+                 +-----+-----+
+                 |           |
+                 v           v
+               Camera    Microphone
+                 |           |
+                 v           v
+             Visual Input  Audio Input
+                 |           |
+                 v           v
+                CNN    Speech Processing
+                 |           |
+                 |           v
+                 |       Response Text
+                 |           |
+                 |           v
+                 |          BERT
+                 |           |
+                 +-----+-----+
+                       |
+                       v
+               Evaluation Results
+                       |
+                       v
+              LLM-Based Feedback
+                       |
+                       v
+              Interview Dashboard
 ```
 
 ---
 
 ## 📊 Interview Evaluation Pipeline
 
-The platform explores a multi-dimensional approach to interview evaluation.
+The platform explores a multi-dimensional approach to interview evaluation. Instead of relying only on a candidate's written or spoken answer, the system considers multiple sources of information.
 
-Instead of relying only on a candidate's written or spoken answer, the system considers multiple sources of information.
-
-| Evaluation Dimension | Input | Processing | Expected Result |
+| Evaluation dimension | Input | Processing | Expected result |
 |---|---|---|---|
-| Answer Relevance | Candidate response | BERT | Contextual relevance information |
-| Visual Presentation | Camera input | CNN | Posture-related observations |
-| Spoken Response | Audio recording | Speech Processing | Processed speech information |
-| Interview Interaction | Previous questions and answers | LLM | Contextual follow-up questions |
-| Overall Feedback | Available evaluation results | AI Integration | Interview performance insights |
+| Answer relevance | Candidate response | BERT | Contextual relevance information |
+| Visual presentation | Camera input | CNN | Posture-related observations |
+| Spoken response | Audio recording | Speech processing | Processed speech information |
+| Interview interaction | Previous questions and answers | LLM | Contextual follow-up questions |
+| Overall feedback | Available evaluation results | AI integration | Interview performance insights |
 
-### Evaluation Stages
+### Evaluation stages
 
-**1. Response Analysis**
+**1. Response analysis**
 
 The candidate's response is processed and analyzed in relation to the corresponding interview question.
 
-**2. Contextual Evaluation**
+**2. Contextual evaluation**
 
 BERT-based NLP techniques support the evaluation of semantic relevance and contextual relationships.
 
-**3. Visual Analysis**
+**3. Visual analysis**
 
 The Computer Vision component processes camera input to identify posture-related patterns.
 
-**4. Interview Continuation**
+**4. Interview continuation**
 
 The LLM uses available interview context to generate relevant follow-up questions.
 
-**5. Feedback Generation**
+**5. Feedback generation**
 
 The system uses available evaluation information to produce feedback that helps candidates identify potential improvement areas.
 
@@ -537,7 +518,7 @@ The system uses available evaluation information to produce feedback that helps 
 
 ## 📂 Project Structure
 
-The following is an illustrative structure showing how the project components can be organized.
+The following is an illustrative structure showing how the project components can be organized. Update it to match the actual files and folders in your repository.
 
 ```text
 I-Interviewer/
@@ -578,7 +559,7 @@ I-Interviewer/
 └── README.md
 ```
 
-### Directory Description
+### Directory description
 
 | Directory | Responsibility |
 |---|---|
@@ -595,8 +576,6 @@ I-Interviewer/
 | `backend/services/` | Contains application-level processing logic. |
 | `screenshots/` | Stores application screenshots. |
 
-*Note: This structure is illustrative. Update it according to the actual project directories and filenames.*
-
 ---
 
 ## 🚀 Installation and Setup
@@ -608,25 +587,26 @@ Follow these instructions to configure the project locally.
 Make sure the following tools are installed:
 
 - Python 3.x
-- Node.js
-- npm
+- Node.js and npm
 - Git
 - Visual Studio Code or another code editor
 - A modern web browser with camera and microphone support
 
-### 1. Clone the Repository
+### 1. Clone the repository
+
+Replace the placeholder with your actual repository URL.
 
 ```bash
-git clone <repository-url>
+git clone YOUR_REPOSITORY_URL
 ```
 
-### 2. Navigate to the Project Directory
+### 2. Navigate to the project directory
 
 ```bash
 cd I-Interviewer
 ```
 
-### 3. Configure the Backend
+### 3. Configure the backend
 
 Navigate to the backend directory:
 
@@ -644,7 +624,7 @@ Activate the environment.
 
 **Windows:**
 
-```bash
+```powershell
 venv\Scripts\activate
 ```
 
@@ -654,19 +634,19 @@ venv\Scripts\activate
 source venv/bin/activate
 ```
 
-### 4. Install Backend Dependencies
+### 4. Install backend dependencies
 
-If a `requirements.txt` file is available:
+If a `requirements.txt` file is available, run:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Make sure all dependencies required by your actual implementation are included in this file.
+Make sure this file includes the dependencies required by your actual implementation.
 
-### 5. Configure the Frontend
+### 5. Configure the frontend
 
-Open another terminal and navigate to the frontend directory:
+Open another terminal and navigate to the frontend directory from the project root:
 
 ```bash
 cd frontend
@@ -678,13 +658,19 @@ Install the Node.js dependencies:
 npm install
 ```
 
+### 6. Configure environment variables
+
+If the application uses API keys or other configuration values, place them in a local environment file such as `.env`.
+
+Do not commit API keys, passwords, or other secrets to the repository. Add local environment files to `.gitignore`.
+
 ---
 
 ## ▶️ Running the Application
 
-The frontend and backend should run as separate processes.
+Run the backend and frontend as separate processes.
 
-### 1. Start the Backend
+### 1. Start the backend
 
 Navigate to the backend directory and activate the virtual environment.
 
@@ -696,11 +682,9 @@ uvicorn main:app --reload
 
 If your application uses a different backend framework or entry point, adjust the command accordingly.
 
-### 2. Start the Frontend
+### 2. Start the frontend
 
-Open another terminal and navigate to the frontend directory.
-
-Run:
+Open another terminal, navigate to the frontend directory, and run:
 
 ```bash
 npm run dev
@@ -712,33 +696,31 @@ Vite normally starts the frontend at:
 http://localhost:5173
 ```
 
-### 3. Access the Application
+### 3. Access the application
 
 Open the frontend URL in your browser.
 
-Allow camera and microphone permissions when requested to use the interview recording and visual analysis functionality.
+Allow camera and microphone permissions when requested to use the interview recording and visual analysis features.
 
-> **Note:** These commands assume a Vite frontend and a FastAPI backend. Adjust them to match the actual implementation.
+> **Note:** The commands above assume a Vite frontend and a FastAPI backend. Adjust them to match your actual implementation.
 
 ---
 
 ## 🚧 Development Status
 
-I Interviewer is currently under development.
-
-The following table represents the major development areas. Update each status as the corresponding component is implemented and tested.
+I Interviewer is currently under development. The following table lists the main development areas. Update each status as the corresponding component is implemented and tested.
 
 | Component | Description | Status |
 |---|---|---|
 | Frontend | React and Vite interface | In Development |
-| Camera Integration | Browser camera access | In Development |
-| Microphone Integration | Audio recording | In Development |
+| Camera integration | Browser camera access | In Development |
+| Microphone integration | Audio recording | In Development |
 | Computer Vision | CNN-based posture analysis | In Development |
 | NLP | BERT-based response evaluation | In Development |
-| Speech Processing | Spoken-response processing | In Development |
+| Speech processing | Spoken-response processing | In Development |
 | Generative AI | Dynamic question generation | In Development |
-| Backend Integration | Python API services | In Development |
-| Results Dashboard | Interview performance insights | In Development |
+| Backend integration | Python API services | In Development |
+| Results dashboard | Interview performance insights | In Development |
 
 ---
 
@@ -746,48 +728,46 @@ The following table represents the major development areas. Update each status a
 
 The platform can be extended with additional capabilities to improve interview simulation, AI evaluation, and performance analysis.
 
-### AI and Machine Learning Improvements
+### AI and machine learning improvements
 
-- [ ] **Advanced Visual Analysis:** Improve posture-related analysis using more advanced computer vision techniques.
-- [ ] **Answer Quality Evaluation:** Extend response evaluation beyond semantic relevance to include completeness and technical correctness.
-- [ ] **Speech Analysis:** Improve speech recognition and audio processing.
-- [ ] **Model Explainability:** Provide understandable explanations of evaluation results.
-- [ ] **Confidence-Aware Evaluation:** Include uncertainty indicators when model predictions are unreliable.
-- [ ] **Multimodal Evaluation:** Explore combining audio, visual, and text-based information into a unified evaluation pipeline.
+- [ ] **Advanced visual analysis:** Improve posture-related analysis using additional computer vision techniques.
+- [ ] **Answer quality evaluation:** Extend response evaluation beyond semantic relevance to include completeness and technical correctness.
+- [ ] **Speech analysis:** Improve speech recognition and audio processing.
+- [ ] **Model explainability:** Provide understandable explanations of evaluation results.
+- [ ] **Confidence-aware evaluation:** Include uncertainty indicators when model predictions are unreliable.
+- [ ] **Multimodal evaluation:** Explore combining audio, visual, and text information into a unified evaluation pipeline.
 
-### Interview Experience Improvements
+### Interview experience improvements
 
-- [ ] **Multiple Interview Types:** Support technical, behavioral, and HR interviews.
-- [ ] **Difficulty Levels:** Introduce beginner, intermediate, and advanced interview sessions.
-- [ ] **Role-Based Interviews:** Generate questions for different technical and professional roles.
-- [ ] **Adaptive Follow-Ups:** Generate questions according to previous responses.
-- [ ] **Custom Interview Sessions:** Allow candidates to configure interview duration and topics.
-- [ ] **Interview History:** Maintain previous interview sessions for future review.
+- [ ] **Multiple interview types:** Support technical, behavioral, and HR interviews.
+- [ ] **Difficulty levels:** Introduce beginner, intermediate, and advanced interview sessions.
+- [ ] **Role-based interviews:** Generate questions for different technical and professional roles.
+- [ ] **Adaptive follow-ups:** Generate questions according to previous responses.
+- [ ] **Custom interview sessions:** Allow candidates to configure interview duration and topics.
+- [ ] **Interview history:** Maintain previous interview sessions for future review.
 
-### Dashboard and Analytics Improvements
+### Dashboard and analytics improvements
 
-- [ ] **Performance Reports:** Generate detailed interview performance summaries.
-- [ ] **Visual Analytics:** Display evaluation insights using charts.
-- [ ] **Session Comparison:** Compare results across multiple practice sessions.
-- [ ] **Improvement Tracking:** Identify recurring areas that require practice.
-- [ ] **Personalized Recommendations:** Suggest additional practice topics based on evaluation results.
+- [ ] **Performance reports:** Generate detailed interview performance summaries.
+- [ ] **Visual analytics:** Display evaluation insights using charts.
+- [ ] **Session comparison:** Compare results across multiple practice sessions.
+- [ ] **Improvement tracking:** Identify recurring areas that require practice.
+- [ ] **Personalized recommendations:** Suggest practice topics based on evaluation results.
 
-### Platform Improvements
+### Platform improvements
 
-- User authentication and profile management.
-- Secure interview session storage.
-- Improved real-time processing performance.
-- Better error handling and model inference management.
-- Downloadable interview reports.
-- Improved accessibility and responsive design.
+- [ ] User authentication and profile management.
+- [ ] Secure interview session storage.
+- [ ] Improved real-time processing performance.
+- [ ] Better error handling and model inference management.
+- [ ] Downloadable interview reports.
+- [ ] Improved accessibility and responsive design.
 
 ---
 
 ## ⚠️ Limitations and Responsible AI
 
-I Interviewer is being developed as an educational and interview preparation platform.
-
-The system's AI-generated results should be interpreted with the following limitations in mind:
+I Interviewer is being developed as an educational and interview preparation platform. Its AI-generated results should be interpreted with the following limitations in mind:
 
 - AI-generated feedback may contain errors or inaccurate information.
 - Model predictions should not be considered definitive assessments of candidate abilities.
@@ -796,7 +776,7 @@ The system's AI-generated results should be interpreted with the following limit
 - NLP evaluation may not fully understand technical correctness, context, or alternative valid answers.
 - LLM-generated questions and feedback may contain inaccurate or irrelevant information.
 
-### Privacy and Responsible AI
+### Privacy and responsible AI
 
 - Camera and microphone access should require the candidate's permission.
 - Interview recordings and personal information should be handled securely.
@@ -846,7 +826,7 @@ This project provides practical experience in multiple areas of artificial intel
 
 - Developing backend services using Python.
 - Designing REST APIs.
-- Implementing WebSocket communication.
+- Implementing WebSocket communication, where used.
 - Integrating AI models with backend services.
 - Managing audio and video processing workflows.
 
@@ -869,9 +849,9 @@ This project provides practical experience in multiple areas of artificial intel
 ---
 
 <p align="center">
+  <strong>🎙️ Practice Smarter. Improve Continuously. Interview Better.</strong>
+</p>
 
-### 🎙️ Practice Smarter. Improve Continuously. Interview Better.
-
-**Exploring the Future of AI-Powered Interview Preparation.**
-
+<p align="center">
+  Exploring the Future of AI-Powered Interview Preparation.
 </p>
